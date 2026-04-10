@@ -1,6 +1,7 @@
 {
   "name": "preces",
   "version": "0.1.0",
+  "description": "A modern, minimalist reconstruction of the traditional Prayers of St. Bridget (The Fifteen Oos).",
   "private": true,
   "scripts": {
     "dev": "next dev",
