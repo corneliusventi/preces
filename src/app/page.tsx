@@ -74,7 +74,7 @@ export default function Home() {
 
       {/* Simple Footer Slide */}
       <section className="h-[100dvh] w-full snap-start snap-always flex flex-col items-center justify-center px-6 text-center">
-        <div className="mb-12 opacity-20 dark:opacity-[0.03] text-gray-900 dark:text-gray-50">
+        <div className="mb-12 opacity-20 dark:opacity-60 text-gray-900 dark:text-gray-50">
           <svg className="w-16 h-16 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={0.5} d="M12 3v18m-5-13h10" />
           </svg>
